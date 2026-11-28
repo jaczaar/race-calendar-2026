@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work | Jacques Zaarour</title>
+  <meta name="description" content="Physical AI at Vention: perception, motion planning and unstructured picking.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js"></script>
+</head>
+<body>
+  <nav class="nav" aria-label="Main">
+    <div class="nav-inner">
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="work.html" aria-current="page">Work</a>
+        <a href="endurance.html">Endurance</a>
+        <a href="travel.html">Travel</a>
+        <a href="calendar.html">Races</a>
+      </div>
+      <button class="theme-btn" type="button" aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button>
+    </div>
+  </nav>
+
+  <main>
+    <section>
+      <div class="eyebrow">Robotics</div>
+      <h1>Physical AI at Vention</h1>
+      <p class="lead">Perception, collision-aware path planning, hand pose estimation and unstructured picking, from prototype to customer cells.</p>
+    </section>
+
+    <section class="rail" aria-label="Robotics clips">
+      <figure class="vcard">
+        <div class="frame"><video data-inview src="assets/robotics-unstructured-picking.mp4" poster="assets/robotics-unstructured-picking-poster.jpg" muted loop playsinline preload="none" aria-label="Robot arm picking parts from a cluttered bin"></video></div>
+        <figcaption>Unstructured bin picking</figcaption>
+      </figure>
+      <figure class="vcard">
+        <div class="frame"><video data-inview src="assets/robotics-cell-motion.mp4" poster="assets/robotics-cell-motion-poster.jpg" muted loop playsinline preload="none" aria-label="Robot arm moving inside a guarded cell"></video></div>
+        <figcaption>Collision-aware motion in a live cell</figcaption>
+      </figure>
+      <figure class="vcard">
+        <div class="frame"><video data-inview src="assets/robotics-most-days.mp4" poster="assets/robotics-most-days-poster.jpg" muted loop playsinline preload="none" aria-label="Robotics, most days"></video></div>
+        <figcaption>Robotics, most days</figcaption>
+      </figure>
+    </section>
+
+    <section class="feature">
+      <picture>
+        <source media="(max-width: 699px)" srcset="assets/kotinos-mobile.jpg">
+        <img src="assets/kotinos-desktop.jpg" alt="Kotinos athlete scorecard site" loading="lazy">
+      </picture>
+      <div class="feature-body">
+        <div class="eyebrow">Featured project</div>
+        <h2>Kotinos: athlete scorecards</h2>
+        <p>Agent pipeline that scores athletes from live data. Recording and system map.</p>
+        <div class="btn-row">
+          <a class="btn" href="https://kotinos-share.vercel.app" target="_blank" rel="noopener">Open site</a>
+          <a class="btn ghost" href="https://kotinos-share.vercel.app/kotinos-demo.mp4" target="_blank" rel="noopener">Watch demo</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="aside">On the side: AI agent tooling. <a href="https://jaczaar.com" target="_blank" rel="noopener">jaczaar.com</a> · <a href="https://github.com/jaczaar" target="_blank" rel="noopener">github.com/jaczaar</a></p>
+    </section>
+  </main>
+</body>
+</html>
