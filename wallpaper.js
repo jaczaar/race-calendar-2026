@@ -3,7 +3,7 @@ const path = require('path');
 const { execSync } = require('child_process');
 const fs = require('fs');
 
-const HTML_PATH = path.join(__dirname, 'index.html');
+const HTML_PATH = path.join(__dirname, 'calendar.html');
 const PATH_A = path.join(__dirname, 'wallpaper.png');
 const PATH_B = path.join(__dirname, 'wallpaper2.png');
 const STATE_FILE = path.join(__dirname, '.wallpaper-last');
