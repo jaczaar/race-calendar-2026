@@ -4,68 +4,140 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Work | Jacques Zaarour</title>
-  <meta name="description" content="Physical AI at Vention: perception, motion planning and unstructured picking.">
+  <meta name="description" content="Physical AI at Vention, resume, and the Kotinos side project.">
+  <meta name="theme-color" content="#dedbd6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231c3927'/%3E%3Cpath d='M9 26V15a7 7 0 0 1 14 0v11z' fill='%23849380'/%3E%3Cpath d='M9 26l5-6 3 3 2-2 4 5z' fill='%23dedbd6'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js"></script>
 </head>
 <body>
   <nav class="nav" aria-label="Main">
-    <div class="nav-inner">
-      <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="work.html" aria-current="page">Work</a>
-        <a href="endurance.html">Endurance</a>
-        <a href="travel.html">Travel</a>
-        <a href="calendar.html">Races</a>
-      </div>
-      <button class="theme-btn" type="button" aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button>
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">Jacques Zaarour</a>
+      <div class="nav-links"><a href="work.html" aria-current="page">Work</a><a href="endurance.html">Athletic</a><a href="travel.html">Travel</a></div>
     </div>
   </nav>
 
   <main>
-    <section>
-      <div class="eyebrow">Robotics</div>
-      <h1>Physical AI at Vention</h1>
-      <p class="lead">Perception, collision-aware path planning, hand pose estimation and unstructured picking, from prototype to customer cells.</p>
-    </section>
+    <header class="page-head">
+      <div class="wrap">
+        <h1 class="title enter" style="--i:0">Work</h1>
+        <p class="line enter" style="--i:1">Tech lead, Physical AI at Vention. Perception and motion for robot cells.</p>
+      </div>
+    </header>
 
-    <section class="rail" aria-label="Robotics clips">
-      <figure class="vcard">
-        <div class="frame"><video data-inview src="assets/robotics-unstructured-picking.mp4" poster="assets/robotics-unstructured-picking-poster.jpg" muted loop playsinline preload="none" aria-label="Robot arm picking parts from a cluttered bin"></video></div>
-        <figcaption>Unstructured bin picking</figcaption>
-      </figure>
-      <figure class="vcard">
-        <div class="frame"><video data-inview src="assets/robotics-cell-motion.mp4" poster="assets/robotics-cell-motion-poster.jpg" muted loop playsinline preload="none" aria-label="Robot arm moving inside a guarded cell"></video></div>
-        <figcaption>Collision-aware motion in a live cell</figcaption>
-      </figure>
-      <figure class="vcard">
-        <div class="frame"><video data-inview src="assets/robotics-most-days.mp4" poster="assets/robotics-most-days-poster.jpg" muted loop playsinline preload="none" aria-label="Robotics, most days"></video></div>
-        <figcaption>Robotics, most days</figcaption>
-      </figure>
-    </section>
-
-    <section class="feature">
-      <picture>
-        <source media="(max-width: 699px)" srcset="assets/kotinos-mobile.jpg">
-        <img src="assets/kotinos-desktop.jpg" alt="Kotinos athlete scorecard site" loading="lazy">
-      </picture>
-      <div class="feature-body">
-        <div class="eyebrow">Featured project</div>
-        <h2>Kotinos: athlete scorecards</h2>
-        <p>Agent pipeline that scores athletes from live data. Recording and system map.</p>
-        <div class="btn-row">
-          <a class="btn" href="https://kotinos-share.vercel.app" target="_blank" rel="noopener">Open site</a>
-          <a class="btn ghost" href="https://kotinos-share.vercel.app/kotinos-demo.mp4" target="_blank" rel="noopener">Watch demo</a>
+    <section class="band band--dark" aria-labelledby="robo-h">
+      <div class="wrap robo">
+        <figure class="card reveal" data-fs style="margin:0">
+          <div class="media"><video data-inview src="assets/robotics-unstructured-picking.mp4" poster="assets/robotics-unstructured-picking-poster.jpg" muted loop playsinline preload="none" aria-label="Robot arm picking parts from a cluttered bin"></video></div>
+          <figcaption class="over"><b>Unstructured bin picking</b><small>GRIIP SDK, in a live cell</small></figcaption>
+        </figure>
+        <div class="robo-copy">
+          <div class="reveal">
+            <h2 class="h2" id="robo-h">Physical AI</h2>
+            <p class="line">Vision finds the part. Planning moves the arm.</p>
+          </div>
+          <div class="robo-side" data-stagger>
+            <figure class="card" data-fs style="margin:0">
+              <div class="media"><video data-inview src="assets/robotics-cell-motion.mp4" poster="assets/robotics-cell-motion-poster.jpg" muted loop playsinline preload="none" aria-label="Robot arm moving inside a guarded cell"></video></div>
+              <figcaption class="over"><b>Collision-aware motion</b></figcaption>
+            </figure>
+            <figure class="card" data-fs style="margin:0">
+              <div class="media"><video data-inview src="assets/robotics-most-days.mp4" poster="assets/robotics-most-days-poster.jpg" muted loop playsinline preload="none" aria-label="Robotics, most days"></video></div>
+              <figcaption class="over"><b>Most days</b></figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </section>
 
-    <section>
-      <p class="aside">On the side: AI agent tooling. <a href="https://jaczaar.com" target="_blank" rel="noopener">jaczaar.com</a> · <a href="https://github.com/jaczaar" target="_blank" rel="noopener">github.com/jaczaar</a></p>
+    <section class="band" aria-labelledby="cv-h">
+      <div class="wrap">
+        <div class="head reveal">
+          <div><h2 class="h2" id="cv-h">Resume</h2><p class="line">Software engineer with a mechanical engineering degree.</p></div>
+        </div>
+        <div class="resume">
+          <div class="reveal">
+            <h3>Experience</h3>
+            <ol class="timeline"><li class="role"><details open><summary><span class="t">Software Engineer III, Physical AI</span><span class="org">Vention</span><span class="when">Sep 2026 to present</span><span class="tog"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></summary><ul><li>Tech lead for AI Applications. Lead developer of the GRIIP bin-picking SDK.</li><li>Perception and motion planning for autonomous robot cells, plus the AI Operator App.</li></ul></details></li><li class="role"><details><summary><span class="t">Software Engineer II</span><span class="org">Vention</span><span class="when">2024 to Aug 2026</span><span class="tog"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></summary><ul><li>Full-stack apps wrapping AI vision pipelines (FoundationPose, SAM3).</li><li>Led the Nx monorepo migration of 15+ apps. Real-time analytics.</li></ul></details></li><li class="role"><div class="row"><span class="t">SDET / QA</span><span class="org">Vention</span><span class="when">Aug 2024 to Dec 2024</span></div></li><li class="role"><details><summary><span class="t">Software Consultant Intern</span><span class="org">KPMG</span><span class="when">May to Aug 2023</span><span class="tog"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></span></summary><ul><li>Built a GPT add-in for Excel in C# and .NET.</li></ul></details></li></ol>
+          </div>
+          <div class="facts" data-stagger>
+            <div class="fact-card">
+              <h3 class="t">McGill University</h3>
+              <p>BS Mechanical Engineering, Minor in Software Engineering</p>
+              <p class="m">3.8 GPA, Distinction</p>
+            </div>
+            <div class="fact-card">
+              <h3 class="t">McGill Rocket Team</h3>
+              <p>Propulsion lead</p>
+              <p class="m">Best Design, Spaceport America Cup 2022</p>
+            </div>
+            <div class="fact-card">
+              <h3 class="t">Skills</h3>
+              <div class="tag-group"><small>Software</small><div class="tags"><span>Python</span><span>TypeScript</span><span>React</span><span>NestJS</span><span>gRPC</span><span>FastAPI</span></div></div><div class="tag-group"><small>AI and robotics</small><div class="tags"><span>Computer vision</span><span>FoundationPose</span><span>SAM3</span><span>Motion planning</span><span>Claude</span><span>Agents</span></div></div><div class="tag-group"><small>Infrastructure</small><div class="tags"><span>AWS</span><span>GCP</span><span>Docker</span><span>GitHub Actions</span><span>Nx</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
+
+    <section class="band band--ink" aria-labelledby="kot-h">
+      <div class="wrap kot">
+        <div class="kot-media reveal">
+          <a class="shots" href="https://kotinos-share.vercel.app" target="_blank" rel="noopener" aria-label="Open the Kotinos site">
+            <img src="assets/kotinos-desktop.jpg" alt="Kotinos site on desktop" loading="lazy" decoding="async" class="desk" width="1200" height="750">
+            <img src="assets/kotinos-mobile.jpg" alt="Kotinos site on mobile" loading="lazy" decoding="async" class="mob" width="555" height="1200">
+          </a>
+          <div class="kot-copy">
+            <span class="badge badge--sage">Side project</span>
+            <h2 class="h2" id="kot-h" style="margin-top:14px">Kotinos</h2>
+            <p class="line">Athlete scorecards for sponsors, built by agents from live data.</p>
+            <div class="btn-row">
+              <a class="btn" href="https://kotinos-share.vercel.app" target="_blank" rel="noopener">Open the site <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
+              <a class="btn ghost" href="https://kotinos-share.vercel.app/kotinos-demo.mp4" target="_blank" rel="noopener">Watch the demo</a>
+            </div>
+          </div>
+        </div>
+        <div class="demo reveal" data-demo="kotinos" aria-labelledby="kot-run-h">
+          <h3 class="h3" id="kot-run-h" style="margin-bottom:16px">Run a scorecard</h3>
+          <p class="note">Simulated run with sample data.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band workflows" aria-labelledby="wf-h">
+      <div class="wrap">
+        <div class="demo reveal" data-demo="workflows">
+          <div class="head" style="margin-bottom:20px"><div><h2 class="h3" id="wf-h">Agent workflows</h2><p class="line">On the side: pick a workflow and run it.</p></div></div>
+          <p class="note">Simulated run with sample data.</p>
+        </div>
+        <div class="side-biz reveal">
+          <p><a class="u" href="https://jaczaar.com" target="_blank" rel="noopener"><b>jaczaar.com</b></a> <i>AI implementation, Anthropic partner network.</i></p>
+          <a class="btn ghost" href="https://github.com/jaczaar" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
   </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p class="foot-name" aria-hidden="true">Jacques Zaarour</p>
+      <div class="foot-grid">
+        <p>Robots by day, long runs before work. Montreal.</p>
+        <ul><li><a class="u" href="work.html">Work</a></li><li><a class="u" href="endurance.html">Athletic</a></li><li><a class="u" href="travel.html">Travel</a></li></ul>
+        <ul>
+          <li><a class="u" href="https://github.com/jaczaar" target="_blank" rel="noopener">GitHub</a><small>jaczaar</small></li>
+          <li><a class="u" href="https://x.com/jaczaar" target="_blank" rel="noopener">X</a><small>@jaczaar</small></li>
+          <li><a class="u" href="https://instagram.com/jackzaarour" target="_blank" rel="noopener">Instagram</a><small>@jackzaarour</small></li>
+          <li><a class="u" href="https://jaczaar.com" target="_blank" rel="noopener">jaczaar.com</a><small>AI implementation</small></li>
+        </ul>
+      </div>
+      <div class="foot-base"><span>Jacques Zaarour, 2026</span><span>Montreal, Quebec</span></div>
+    </div>
+  </footer>
 </body>
 </html>

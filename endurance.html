@@ -3,75 +3,104 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Endurance | Jacques Zaarour</title>
-  <meta name="description" content="Personal bests and the 2026 finish log.">
+  <title>Athletic | Jacques Zaarour</title>
+  <meta name="description" content="Race results, personal bests and photos from triathlon, marathon and HYROX.">
+  <meta name="theme-color" content="#dedbd6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231c3927'/%3E%3Cpath d='M9 26V15a7 7 0 0 1 14 0v11z' fill='%23849380'/%3E%3Cpath d='M9 26l5-6 3 3 2-2 4 5z' fill='%23dedbd6'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js"></script>
 </head>
 <body>
   <nav class="nav" aria-label="Main">
-    <div class="nav-inner">
-      <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="work.html">Work</a>
-        <a href="endurance.html" aria-current="page">Endurance</a>
-        <a href="travel.html">Travel</a>
-        <a href="calendar.html">Races</a>
-      </div>
-      <button class="theme-btn" type="button" aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button>
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">Jacques Zaarour</a>
+      <div class="nav-links"><a href="work.html">Work</a><a href="endurance.html" aria-current="page">Athletic</a><a href="travel.html">Travel</a></div>
     </div>
   </nav>
 
   <main>
-    <section>
-      <h1>Endurance</h1>
-      <p class="lead">Run, tri, HYROX. Eight finishes in 2026.</p>
-    </section>
+    <header class="page-head">
+      <div class="wrap">
+        <h1 class="title enter" style="--i:0">Athletic</h1>
+        <p class="line enter" style="--i:1">Triathlon, marathon and HYROX, out of Montreal.</p>
+      </div>
+    </header>
+    <div class="photo-band enter" style="--i:2" aria-label="Race photos">
+      <figure class="card " style="margin:0"><div class="media"><video data-inview src="assets/tremblant.mp4" poster="assets/tremblant-poster.jpg" muted loop playsinline preload="none" aria-label="Mont-Tremblant 70.3"></video></div><figcaption class="over">Mont-Tremblant 70.3</figcaption></figure><figure class="card wide" style="margin:0"><div class="media"><img src="assets/athletic/2026-longueuil-half.jpg" alt="Longueuil half" loading="lazy" decoding="async"></div><figcaption class="over">Longueuil half</figcaption></figure><figure class="card " style="margin:0"><div class="media"><video data-inview src="assets/maine.mp4" poster="assets/maine-poster.jpg" muted loop playsinline preload="none" aria-label="Maine 70.3"></video></div><figcaption class="over">Maine 70.3</figcaption></figure><figure class="card " style="margin:0"><div class="media"><img src="assets/athletic/2025-valencia.jpg" alt="Valencia marathon" loading="lazy" decoding="async"></div><figcaption class="over">Valencia marathon</figcaption></figure><figure class="card wide" style="margin:0"><div class="media"><img src="assets/athletic/2024-spartan-race.jpg" alt="Spartan 2024" loading="lazy" decoding="async"></div><figcaption class="over">Spartan 2024</figcaption></figure><figure class="card " style="margin:0"><div class="media"><img src="assets/athletic/2026-hyrox-ottawa.jpg" alt="HYROX Ottawa" loading="lazy" decoding="async"></div><figcaption class="over">HYROX Ottawa</figcaption></figure><figure class="card " style="margin:0"><div class="media"><img src="assets/athletic/2026-ndl-5k.jpg" alt="Course NDL 5K" loading="lazy" decoding="async"></div><figcaption class="over">Course NDL 5K</figcaption></figure>
+    </div>
 
-    <section aria-label="Personal bests">
-      <div class="eyebrow">Personal bests</div>
-      <div class="pbs">
-        <div class="pb"><small>5K</small><b>17:04</b></div>
-        <div class="pb"><small>10K</small><b>36:52</b></div>
-        <div class="pb"><small>Half</small><b>1:18:54</b></div>
-        <div class="pb"><small>Marathon</small><b>2:54:05</b></div>
-        <div class="pb"><small>Olympic tri</small><b>2:06:10</b></div>
-        <div class="pb"><small>70.3</small><b>4:33:08</b></div>
-        <div class="pb"><small>HYROX</small><b>1:09:47</b></div>
+    <section class="band band--dark" aria-labelledby="pb-h" style="margin-top:clamp(40px,6vw,80px)">
+      <div class="wrap">
+        <div class="head reveal"><h2 class="h2" id="pb-h">Personal bests</h2></div>
+        <div class="pbs reveal"><div class="pb"><small>5K</small><b class="num">17:04</b><span>Course NDL 2026</span></div><div class="pb"><small>10K</small><b class="num">36:52</b><span>Road 10K</span></div><div class="pb"><small>Half</small><b class="num">1:18:54</b><span>Longueuil 2026</span></div><div class="pb"><small>Marathon</small><b class="num">2:54:05</b><span>Valencia 2025</span></div><div class="pb"><small>Olympic tri</small><b class="num">2:06:10</b><span>Esprit 2026</span></div><div class="pb"><small>70.3</small><b class="num">4:33:08</b><span>Maine 2026</span></div><div class="pb"><small>HYROX</small><b class="num">1:09:47</b><span>Ottawa 2026</span></div></div>
       </div>
     </section>
 
-    <section aria-label="2026 finish log">
-      <h2>2026 finishes</h2>
-      <ul class="log">
-        <li><span class="d">May 14</span><span class="n">HYROX Open Men</span><span class="t">1:09:47</span><span class="p">Nepean</span></li>
-        <li><span class="d">Jun 21</span><span class="n">Ironman 70.3 Mont-Tremblant</span><span class="t">4:48</span><span class="p">Mont-Tremblant</span></li>
-        <li><span class="d">Jul 26</span><span class="n">Ironman 70.3 Maine</span><span class="t">4:33:08</span><span class="p">Qualified, 2027 Worlds</span></li>
-        <li><span class="d">Aug 22</span><span class="n">Spartan Ottawa Super</span><span class="t">1:15</span><span class="p">1st age group</span></li>
-        <li><span class="d">Sep 12</span><span class="n">Sail Challenge Esprit</span><span class="t">2:06:10</span><span class="p">Olympic tri, 4th</span></li>
-        <li><span class="d">Sep 20</span><span class="n">Longueuil Half</span><span class="t">1:18:54</span><span class="p">3rd age group</span></li>
-        <li><span class="d">Oct 4</span><span class="n">HYROX Toronto Doubles</span><span class="t">57:32</span><span class="p">2nd age group, 3rd overall</span></li>
-        <li><span class="d">Oct 18</span><span class="n">Toronto Waterfront Marathon</span><span class="t">3:03</span><span class="p">Toronto</span></li>
-      </ul>
+    <section class="band" aria-labelledby="hl-h">
+      <div class="wrap">
+        <div class="head reveal"><div><h2 class="h2" id="hl-h">Highlights</h2><p class="line">Newest first.</p></div></div>
+        <div class="races" data-stagger>
+          <article class="card race race--text"><div class="km" aria-hidden="true">42.2<small>km</small></div>
+            <div class="top"></div>
+            <div class="over"><div class="d">Oct 18, 2026, Toronto</div><h3>Toronto Waterfront Marathon</h3><div class="tm num">3:03</div><p>Fall marathon on the waterfront.</p></div>
+          </article><article class="card race"><div class="media"><video data-inview src="assets/athletic/2026-hyrox-toronto.mp4" poster="assets/athletic/2026-hyrox-toronto-poster.jpg" muted loop playsinline preload="none" aria-label="HYROX Toronto Doubles"></video></div>
+            <div class="top"><span class="badge">2nd AG</span></div>
+            <div class="over"><div class="d">Oct 2026, Toronto, ON</div><h3>HYROX Toronto Doubles</h3><div class="tm num">57:32</div><p>Doubles, on the podium.</p></div>
+          </article><article class="card race"><div class="media"><img src="assets/athletic/2026-longueuil-half.jpg" alt="Longueuil Half Marathon" loading="lazy" decoding="async"></div>
+            <div class="top"><span class="badge badge--sage">PB</span><span class="badge">3rd AG</span></div>
+            <div class="over"><div class="d">Sep 2026, Longueuil, QC</div><h3>Longueuil Half Marathon</h3><div class="tm num">1:18:54</div><p>Half marathon best.</p></div>
+          </article><article class="card race"><div class="media"><img src="assets/athletic/2026-esprit-triathlon.jpg" alt="Esprit Triathlon, Olympic" loading="lazy" decoding="async"></div>
+            <div class="top"><span class="badge badge--sage">PB</span><span class="badge">4th</span></div>
+            <div class="over"><div class="d">Sep 2026, Montreal, QC</div><h3>Esprit Triathlon, Olympic</h3><div class="tm num">2:06:10</div><p>Olympic distance best.</p></div>
+          </article><article class="card race"><div class="media"><video data-inview src="assets/athletic/2026-spartan-ottawa.mp4" poster="assets/athletic/2026-spartan-ottawa-poster.jpg" muted loop playsinline preload="none" aria-label="Spartan Ottawa Super"></video></div>
+            <div class="top"><span class="badge">1st AG</span></div>
+            <div class="over"><div class="d">Aug 2026, Ottawa, ON</div><h3>Spartan Ottawa Super</h3><div class="tm num">1:15</div><p>Age group win.</p></div>
+          </article><article class="card race"><div class="media"><img src="assets/athletic/2026-ironman-maine.jpg" alt="Ironman 70.3 Maine" loading="lazy" decoding="async"></div>
+            <div class="top"><span class="badge">Worlds qualifier</span></div>
+            <div class="over"><div class="d">Jul 2026, Augusta, ME</div><h3>Ironman 70.3 Maine</h3><div class="tm num">4:33:08</div><p>Qualified for 70.3 Worlds.</p></div>
+          </article><article class="card race"><div class="media"><img src="assets/athletic/2026-ironman-tremblant.jpg" alt="Ironman 70.3 Mont-Tremblant" loading="lazy" decoding="async"></div>
+            <div class="top"></div>
+            <div class="over"><div class="d">Jun 2026, Mont-Tremblant, QC</div><h3>Ironman 70.3 Mont-Tremblant</h3><div class="tm num">4:48:31</div><p>First 70.3 of the year.</p></div>
+          </article><article class="card race"><div class="media"><img src="assets/athletic/2026-hyrox-ottawa.jpg" alt="HYROX Ottawa" loading="lazy" decoding="async"></div>
+            <div class="top"><span class="badge badge--sage">PB</span></div>
+            <div class="over"><div class="d">May 2026, Ottawa, ON</div><h3>HYROX Ottawa</h3><div class="tm num">1:09:47</div><p>Singles best.</p></div>
+          </article><article class="card race"><div class="media"><img src="assets/athletic/2025-valencia.jpg" alt="Valencia Marathon" loading="lazy" decoding="async"></div>
+            <div class="top"><span class="badge badge--sage">PB</span></div>
+            <div class="over"><div class="d">Dec 2025, Valencia, Spain</div><h3>Valencia Marathon</h3><div class="tm num">2:54:05</div><p>First sub-3.</p></div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="vgrid pair" aria-label="Race clips">
-      <figure class="vcard">
-        <div class="frame"><video data-inview src="assets/tremblant.mp4" poster="assets/tremblant-poster.jpg" muted loop playsinline preload="none" aria-label="Finish line at 70.3 Mont-Tremblant"></video></div>
-        <figcaption>70.3 Mont-Tremblant</figcaption>
-      </figure>
-      <figure class="vcard">
-        <div class="frame"><video data-inview src="assets/maine.mp4" poster="assets/maine-poster.jpg" muted loop playsinline preload="none" aria-label="Bike course at 70.3 Maine"></video></div>
-        <figcaption>70.3 Maine</figcaption>
-      </figure>
+    <section class="band band--light" aria-labelledby="all-h" style="padding-top:0">
+      <div class="wrap">
+        <div class="head reveal"><h2 class="h2" id="all-h">All races</h2></div>
+        <div class="filters" role="group" aria-label="Filter by race type"><button class="chip" type="button" data-type="all" aria-pressed="true">All</button><button class="chip" type="button" data-type="5k" aria-pressed="false">5K</button><button class="chip" type="button" data-type="10k" aria-pressed="false">10K</button><button class="chip" type="button" data-type="half" aria-pressed="false">Half</button><button class="chip" type="button" data-type="marathon" aria-pressed="false">Marathon</button><button class="chip" type="button" data-type="tri" aria-pressed="false">Tri</button><button class="chip" type="button" data-type="70.3" aria-pressed="false">70.3</button><button class="chip" type="button" data-type="hyrox" aria-pressed="false">HYROX</button><button class="chip" type="button" data-type="ocr" aria-pressed="false">OCR</button></div>
+        <div class="year reveal"><h3>2026</h3><ul><li class="rrow" data-type="marathon"><span class="th"></span><span><span class="n">Toronto Waterfront Marathon</span><br><span class="m">Oct, Marathon</span></span><span class="tm num">3:03</span></li><li class="rrow" data-type="hyrox"><span class="th"><img src="assets/athletic/2026-hyrox-toronto-poster.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">HYROX Toronto Doubles</span><br><span class="m">Oct, HYROX<span class="badge">2nd AG</span></span></span><span class="tm num">57:32</span></li><li class="rrow" data-type="half"><span class="th"><img src="assets/athletic/2026-longueuil-half.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Longueuil Half Marathon</span><br><span class="m">Sep, Half<span class="badge">PB</span></span></span><span class="tm num">1:18:54</span></li><li class="rrow" data-type="tri"><span class="th"><img src="assets/athletic/2026-esprit-triathlon.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Esprit Triathlon, Olympic</span><br><span class="m">Sep, Tri<span class="badge">PB</span></span></span><span class="tm num">2:06:10</span></li><li class="rrow" data-type="ocr"><span class="th"><img src="assets/athletic/2026-spartan-ottawa-poster.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Spartan Ottawa Super</span><br><span class="m">Aug, OCR<span class="badge">1st AG</span></span></span><span class="tm num">1:15</span></li><li class="rrow" data-type="70.3"><span class="th"><img src="assets/athletic/2026-ironman-maine.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Ironman 70.3 Maine</span><br><span class="m">Jul, 70.3<span class="badge">Worlds</span></span></span><span class="tm num">4:33:08</span></li><li class="rrow" data-type="70.3"><span class="th"><img src="assets/athletic/2026-ironman-tremblant.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Ironman 70.3 Mont-Tremblant</span><br><span class="m">Jun, 70.3</span></span><span class="tm num">4:48:31</span></li><li class="rrow" data-type="hyrox"><span class="th"><img src="assets/athletic/2026-hyrox-ottawa.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">HYROX Ottawa</span><br><span class="m">May, HYROX<span class="badge">PB</span></span></span><span class="tm num">1:09:47</span></li><li class="rrow" data-type="5k"><span class="th"><img src="assets/athletic/2026-ndl-5k.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Course NDL 5K</span><br><span class="m">May, 5K<span class="badge">PB</span></span></span><span class="tm num">17:04</span></li><li class="rrow" data-type="half"><span class="th"><img src="assets/athletic/2026-nespresso-half.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">21K Nespresso</span><br><span class="m">Apr, Half</span></span><span class="tm num">1:20:33</span></li></ul></div><div class="year reveal"><h3>2025</h3><ul><li class="rrow" data-type="marathon"><span class="th"><img src="assets/athletic/2025-valencia.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Valencia Marathon</span><br><span class="m">Dec, Marathon<span class="badge">PB</span></span></span><span class="tm num">2:54:05</span></li><li class="rrow" data-type="half"><span class="th"><img src="assets/athletic/2025-demi-marathon-jean-drapeau.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Jean-Drapeau Half Marathon</span><br><span class="m">Oct, Half</span></span><span class="tm num">1:19:25</span></li><li class="rrow" data-type="half"><span class="th"><img src="assets/athletic/2025-long-beach-half.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Long Beach Half Marathon</span><br><span class="m">Oct, Half</span></span><span class="tm num">1:24:26</span></li><li class="rrow" data-type="half"><span class="th"><img src="assets/athletic/2025-beneva-half-marathon.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Beneva Montreal Half</span><br><span class="m">Sep, Half</span></span><span class="tm num">1:20:12</span></li><li class="rrow" data-type="tri"><span class="th"><img src="assets/athletic/2025-triathlon-mtl.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Esprit Triathlon</span><br><span class="m">Sep, Tri</span></span><span class="tm num">2:10:45</span></li><li class="rrow" data-type="hyrox"><span class="th"><img src="assets/athletic/2025-hyrox.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">HYROX NYC</span><br><span class="m">May, HYROX</span></span><span class="tm num">1:12:00</span></li><li class="rrow" data-type="marathon"><span class="th"><img src="assets/athletic/2025-toronto-marathon.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Toronto Marathon</span><br><span class="m">May, Marathon</span></span><span class="tm num">3:02:05</span></li></ul></div><div class="year reveal"><h3>2024</h3><ul><li class="rrow" data-type="marathon"><span class="th"><img src="assets/athletic/2024-toronto-marathon.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Toronto Marathon, first full</span><br><span class="m">Oct, Marathon</span></span><span class="tm num">3:04:06</span></li><li class="rrow" data-type="tri"><span class="th"><img src="assets/athletic/2024-challenge-montreal.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Montreal Triathlon</span><br><span class="m">Sep, Tri</span></span><span class="tm num">2:15:10</span></li><li class="rrow" data-type="ocr"><span class="th"><img src="assets/athletic/2024-spartan-race.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Spartan Race</span><br><span class="m">Aug, OCR</span></span><span class="tm num">1st AG</span></li><li class="rrow" data-type="10k"><span class="th"><img src="assets/athletic/2024-ottawa-10k.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span><span><span class="n">Ottawa 10K</span><br><span class="m">May, 10K</span></span><span class="tm num">39:12</span></li></ul></div>
+        <p class="empty" hidden>No races of this type yet.</p>
+      </div>
     </section>
 
-    <section>
-      <a class="btn" href="calendar.html">Full race calendar</a>
-    </section>
   </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p class="foot-name" aria-hidden="true">Jacques Zaarour</p>
+      <div class="foot-grid">
+        <p>Robots by day, long runs before work. Montreal.</p>
+        <ul><li><a class="u" href="work.html">Work</a></li><li><a class="u" href="endurance.html">Athletic</a></li><li><a class="u" href="travel.html">Travel</a></li></ul>
+        <ul>
+          <li><a class="u" href="https://github.com/jaczaar" target="_blank" rel="noopener">GitHub</a><small>jaczaar</small></li>
+          <li><a class="u" href="https://x.com/jaczaar" target="_blank" rel="noopener">X</a><small>@jaczaar</small></li>
+          <li><a class="u" href="https://instagram.com/jackzaarour" target="_blank" rel="noopener">Instagram</a><small>@jackzaarour</small></li>
+          <li><a class="u" href="https://jaczaar.com" target="_blank" rel="noopener">jaczaar.com</a><small>AI implementation</small></li>
+        </ul>
+      </div>
+      <div class="foot-base"><span>Jacques Zaarour, 2026</span><span>Montreal, Quebec</span></div>
+    </div>
+  </footer>
 </body>
 </html>
