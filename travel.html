@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Travel | Jacques Zaarour</title>
   <meta name="description" content="Travel clips from Belize, Guatemala, Utah, California, Scotland, British Columbia, Puerto Rico and Costa Rica.">
-  <meta name="theme-color" content="#dedbd6">
+  <meta name="theme-color" content="#081b17">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231c3927'/%3E%3Cpath d='M9 26V15a7 7 0 0 1 14 0v11z' fill='%23849380'/%3E%3Cpath d='M9 26l5-6 3 3 2-2 4 5z' fill='%23dedbd6'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js"></script>
 </head>
@@ -17,15 +17,18 @@
   <nav class="nav" aria-label="Main">
     <div class="wrap nav-inner">
       <a class="brand" href="index.html">Jacques Zaarour</a>
-      <div class="nav-links"><a href="work.html">Work</a><a href="endurance.html">Athletic</a><a href="travel.html" aria-current="page">Travel</a></div>
+      <div class="nav-links"><a href="work.html">.dev</a><a href="endurance.html">Endurance</a><a href="travel.html" aria-current="page">Travel</a></div>
+      <a class="btn contact" href="#contact">Contact</a>
     </div>
   </nav>
 
   <main>
-    <header class="page-head">
+    <header class="t-hero">
+      <video data-inview src="assets/travel/scotland/01.mp4" poster="assets/travel/scotland/01.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
       <div class="wrap">
-        <h1 class="title enter" style="--i:0">Travel</h1>
-        <p class="line enter" style="--i:1">Eight places, filmed on the way. Tap a clip for full screen.</p>
+        <p class="eyebrow enter" style="--i:0">Travel</p>
+        <h1 class="title enter" style="--i:1">Where I've been</h1>
+        <p class="lede enter" style="--i:2">Eight places, filmed on the way. Tap a clip to watch it full screen.</p>
       </div>
     </header>
     <section class="band band--light" aria-labelledby="d0" data-reel>
@@ -117,7 +120,7 @@
       </div>
     </section>
 
-    <section class="band band--ink band--tight">
+    <section class="band band--tint">
       <div class="wrap ig reveal">
         <h2 class="h2">More on Instagram</h2>
         <a class="btn" href="https://instagram.com/jackzaarour" target="_blank" rel="noopener">@jackzaarour <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
@@ -126,20 +129,15 @@
 
   </main>
 
-  <footer class="foot">
-    <div class="wrap">
-      <p class="foot-name" aria-hidden="true">Jacques Zaarour</p>
-      <div class="foot-grid">
-        <p>Robots by day, long runs before work. Montreal.</p>
-        <ul><li><a class="u" href="work.html">Work</a></li><li><a class="u" href="endurance.html">Athletic</a></li><li><a class="u" href="travel.html">Travel</a></li></ul>
-        <ul>
-          <li><a class="u" href="https://github.com/jaczaar" target="_blank" rel="noopener">GitHub</a><small>jaczaar</small></li>
-          <li><a class="u" href="https://x.com/jaczaar" target="_blank" rel="noopener">X</a><small>@jaczaar</small></li>
-          <li><a class="u" href="https://instagram.com/jackzaarour" target="_blank" rel="noopener">Instagram</a><small>@jackzaarour</small></li>
-          <li><a class="u" href="https://jaczaar.com" target="_blank" rel="noopener">jaczaar.com</a><small>AI implementation</small></li>
-        </ul>
-      </div>
-      <div class="foot-base"><span>Jacques Zaarour, 2026</span><span>Montreal, Quebec</span></div>
+  <footer class="foot" id="contact">
+    <div class="wrap foot-inner">
+      <p class="foot-name">Jacques Zaarour<small>Montreal, 2026</small></p>
+      <ul>
+        <li><a href="https://github.com/jaczaar" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://x.com/jaczaar" target="_blank" rel="noopener">X</a></li>
+        <li><a href="https://instagram.com/jackzaarour" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://jaczaar.com" target="_blank" rel="noopener">jaczaar.com</a></li>
+      </ul>
     </div>
   </footer>
 </body>

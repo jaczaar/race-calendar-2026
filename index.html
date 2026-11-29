@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jacques Zaarour</title>
   <meta name="description" content="Physical AI engineer at Vention. Endurance athlete. Montreal.">
-  <meta name="theme-color" content="#dedbd6">
+  <meta name="theme-color" content="#081b17">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231c3927'/%3E%3Cpath d='M9 26V15a7 7 0 0 1 14 0v11z' fill='%23849380'/%3E%3Cpath d='M9 26l5-6 3 3 2-2 4 5z' fill='%23dedbd6'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js"></script>
 </head>
@@ -17,65 +17,71 @@
   <nav class="nav" aria-label="Main">
     <div class="wrap nav-inner">
       <a class="brand" href="index.html" aria-current="page">Jacques Zaarour</a>
-      <div class="nav-links"><a href="work.html">Work</a><a href="endurance.html">Athletic</a><a href="travel.html">Travel</a></div>
+      <div class="nav-links"><a href="work.html">.dev</a><a href="endurance.html">Endurance</a><a href="travel.html">Travel</a></div>
+      <a class="btn contact" href="#contact">Contact</a>
     </div>
   </nav>
 
-  <main>
-    <section class="home-hero">
-      <div class="wrap hero-grid">
-        <h1 class="title hero-name"><span class="ln"><span style="--i:0">Jacques</span></span><span class="ln"><span style="--i:1">Zaarour</span></span></h1>
-        <p class="line hero-line enter" style="--i:2">Physical AI engineer at Vention. Endurance athlete.<span class="loc">Montreal</span></p>
-        <div class="arch enter">
-          <img src="assets/jacques-hero-crop.webp" width="800" height="950" alt="Portrait of Jacques Zaarour" fetchpriority="high">
+  <main class="home">
+    <h1 class="sr-only">Jacques Zaarour</h1>
+    <section class="hero" data-carousel aria-roledescription="carousel" aria-label="About Jacques">
+      <div class="wrap">
+        <div class="slides enter" style="--i:0">
+          <article class="slide is-active" aria-roledescription="slide" aria-label="1 of 3">
+            <div class="slide-copy">
+              <p class="eyebrow">Engineer</p>
+              <h2 class="slide-title">Building AI vision and robotics systems</h2>
+              <p class="slide-line">Tech lead, Physical AI at Vention. Perception, motion and production code.</p>
+            </div>
+            <div class="slide-media"><img class="portrait" src="assets/jacques-hero-crop.webp" width="800" height="950" alt="Portrait of Jacques Zaarour" fetchpriority="high"></div>
+          </article>
+          <article class="slide" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true">
+            <div class="slide-copy">
+              <p class="eyebrow">Athlete</p>
+              <h2 class="slide-title">Running, cycling and triathlon</h2>
+              <p class="slide-line">2:54 marathon. 1:18 half. 4:33 70.3 and a 2027 Worlds qualifier.</p>
+            </div>
+            <div class="slide-media"><img src="assets/athletic/2025-demi-marathon-jean-drapeau.jpg" width="1200" height="800" alt="Jacques running the Jean-Drapeau half marathon" decoding="async"></div>
+          </article>
+          <article class="slide" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true">
+            <div class="slide-copy">
+              <p class="eyebrow">Traveler</p>
+              <h2 class="slide-title">Filming trips with a drone</h2>
+              <p class="slide-line">Eight places so far, from Belize to the Isle of Skye.</p>
+            </div>
+            <div class="slide-media"><video src="assets/travel/scotland/02.mp4" poster="assets/travel/scotland/02.jpg" muted loop playsinline preload="none" aria-label="Drone clip from Scotland"></video></div>
+          </article>
         </div>
-        <nav class="entry" aria-label="Sections">
-          <a class="card enter" style="--i:3" href="work.html">
-            <div class="media"><video data-inview src="assets/robotics-unstructured-picking.mp4" poster="assets/robotics-unstructured-picking-poster.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
-            <div class="top"><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span></div>
-            <div class="over"><b>Work</b><small>Robots that pick</small></div>
-          </a>
-          <a class="card enter" style="--i:4" href="endurance.html">
-            <div class="media"><video data-inview src="assets/maine.mp4" poster="assets/athletic/2026-ironman-maine.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
-            <div class="top"><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span></div>
-            <div class="over"><b>Athletic</b><small>Races and PBs</small></div>
-          </a>
-          <a class="card enter" style="--i:5" href="travel.html">
-            <div class="media"><video data-inview src="assets/travel/scotland/01.mp4" poster="assets/travel/scotland/01.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
-            <div class="top"><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span></div>
-            <div class="over"><b>Travel</b><small>Eight places, filmed</small></div>
-          </a>
-        </nav>
-      </div>
-    <div class="ticker" role="region" aria-label="Quick facts">
-      <div class="ticker-track"><ul><li>Physical AI at Vention</li><li>2:54 marathon</li><li>4:33 at Ironman 70.3 Maine</li><li>2027 70.3 Worlds qualifier</li><li>8 places filmed</li></ul><ul aria-hidden="true"><li>Physical AI at Vention</li><li>2:54 marathon</li><li>4:33 at Ironman 70.3 Maine</li><li>2027 70.3 Worlds qualifier</li><li>8 places filmed</li></ul></div>
-    </div>
-  </section>
-
-    <section class="band band--dark band--tight" aria-label="Highlights">
-      <div class="wrap stats" data-stagger>
-        <div class="stat"><b class="num">2:54</b><span>Marathon, Valencia</span></div>
-        <div class="stat"><b class="num">4:33</b><span>Ironman 70.3 Maine</span></div>
-        <div class="stat"><b class="num">2027</b><span>70.3 Worlds qualifier</span></div>
+        <div class="car-ctrl enter" style="--i:1">
+          <div class="dots" role="group" aria-label="Choose slide">
+            <button class="dot" type="button" aria-label="Engineer" aria-current="true"><i></i></button>
+            <button class="dot" type="button" aria-label="Athlete" aria-current="false"><i></i></button>
+            <button class="dot" type="button" aria-label="Traveler" aria-current="false"><i></i></button>
+          </div>
+          <div class="arrows">
+            <button type="button" data-step="-1" aria-label="Previous slide"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+            <button type="button" data-step="1" aria-label="Next slide"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+          </div>
+        </div>
       </div>
     </section>
 
+    <nav class="wrap entries enter" style="--i:2" aria-label="Sections">
+      <a href="work.html"><b>.dev</b><small>AI vision, robotics, full stack.</small></a>
+      <a href="endurance.html"><b>Endurance</b><small>Running, cycling, triathlon.</small></a>
+      <a href="travel.html"><b>Travel</b><small>Drone films from eight places.</small></a>
+    </nav>
   </main>
 
-  <footer class="foot">
-    <div class="wrap">
-      <p class="foot-name" aria-hidden="true">Jacques Zaarour</p>
-      <div class="foot-grid">
-        <p>Robots by day, long runs before work. Montreal.</p>
-        <ul><li><a class="u" href="work.html">Work</a></li><li><a class="u" href="endurance.html">Athletic</a></li><li><a class="u" href="travel.html">Travel</a></li></ul>
-        <ul>
-          <li><a class="u" href="https://github.com/jaczaar" target="_blank" rel="noopener">GitHub</a><small>jaczaar</small></li>
-          <li><a class="u" href="https://x.com/jaczaar" target="_blank" rel="noopener">X</a><small>@jaczaar</small></li>
-          <li><a class="u" href="https://instagram.com/jackzaarour" target="_blank" rel="noopener">Instagram</a><small>@jackzaarour</small></li>
-          <li><a class="u" href="https://jaczaar.com" target="_blank" rel="noopener">jaczaar.com</a><small>AI implementation</small></li>
-        </ul>
-      </div>
-      <div class="foot-base"><span>Jacques Zaarour, 2026</span><span>Montreal, Quebec</span></div>
+  <footer class="foot" id="contact">
+    <div class="wrap foot-inner">
+      <p class="foot-name">Jacques Zaarour<small>Montreal, 2026</small></p>
+      <ul>
+        <li><a href="https://github.com/jaczaar" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://x.com/jaczaar" target="_blank" rel="noopener">X</a></li>
+        <li><a href="https://instagram.com/jackzaarour" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://jaczaar.com" target="_blank" rel="noopener">jaczaar.com</a></li>
+      </ul>
     </div>
   </footer>
 </body>

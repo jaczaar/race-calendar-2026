@@ -12,6 +12,8 @@
     fullscreenClips();
     reelArrows();
     raceFilter();
+    carousel();
+    galleries();
 
     // Pick-and-run demos (work.html). One runner, data per demo below.
     [].forEach.call(document.querySelectorAll('.demo[data-demo]'), function (el) {
@@ -30,6 +32,7 @@
       ticking = true;
       requestAnimationFrame(function () {
         var y = window.scrollY, d = y - last;
+        nav.classList.toggle('is-scrolled', y > 8);
         if (y < 80 || d < -4) nav.classList.remove('is-hidden');
         else if (d > 4) nav.classList.add('is-hidden');
         if (Math.abs(d) > 4) last = y;
@@ -90,6 +93,88 @@
           reel.scrollBy({ left: Number(b.getAttribute('data-dir')) * reel.clientWidth * 0.8, behavior: reduce ? 'auto' : 'smooth' });
         });
       });
+    });
+  }
+
+  // Home hero carousel. The active dot's progress bar is a CSS animation;
+  // its animationend advances the slide, so pausing the animation (hover,
+  // focus, hidden tab) pauses the rotation too. Reduced motion: no autoplay.
+  function carousel() {
+    var root = document.querySelector('[data-carousel]');
+    if (!root) return;
+    var slides = [].slice.call(root.querySelectorAll('.slide'));
+    var dots = [].slice.call(root.querySelectorAll('.dot'));
+    var cur = 0, DUR = 6000;
+    root.style.setProperty('--dur', DUR + 'ms');
+    if (reduce) root.classList.add('is-static');
+
+    function go(n) {
+      var prev = cur;
+      cur = (n + slides.length) % slides.length;
+      slides.forEach(function (s, i) {
+        var on = i === cur;
+        s.classList.toggle('is-active', on);
+        s.setAttribute('aria-hidden', String(!on));
+        var v = s.querySelector('video');
+        if (v) { if (on && !reduce) safePlay(v); else if (!on) setTimeout(function () { if (!s.classList.contains('is-active')) v.pause(); }, 800); }
+      });
+      dots.forEach(function (d, i) {
+        // restart the progress animation even when re-selecting the same dot
+        d.setAttribute('aria-current', 'false');
+        if (i === cur) { void d.offsetWidth; d.setAttribute('aria-current', 'true'); }
+      });
+      return prev;
+    }
+
+    dots.forEach(function (d, i) {
+      d.addEventListener('click', function () { go(i); });
+      d.querySelector('i').addEventListener('animationend', function () { if (i === cur) go(cur + 1); });
+    });
+    [].forEach.call(root.querySelectorAll('[data-step]'), function (b) {
+      b.addEventListener('click', function () { go(cur + Number(b.getAttribute('data-step'))); });
+    });
+    root.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') go(cur + 1);
+      else if (e.key === 'ArrowLeft') go(cur - 1);
+    });
+
+    // Swipe on touch screens.
+    var x0 = null;
+    root.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    root.addEventListener('touchend', function (e) {
+      if (x0 == null) return;
+      var dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1));
+      x0 = null;
+    }, { passive: true });
+
+    function pause(on) { root.classList.toggle('is-paused', on); }
+    root.addEventListener('mouseenter', function () { pause(true); });
+    root.addEventListener('mouseleave', function () { pause(false); });
+    root.addEventListener('focusin', function () { pause(true); });
+    root.addEventListener('focusout', function () { pause(false); });
+  }
+
+  // Race media galleries (endurance.html): count badge and dots follow the swipe.
+  function galleries() {
+    [].forEach.call(document.querySelectorAll('.zz-media'), function (box) {
+      var gal = box.querySelector('.gal');
+      var items = gal ? gal.children : [];
+      if (items.length < 2) return;
+      var count = mk('span', 'gal-count', '1 / ' + items.length);
+      var dots = mk('span', 'gal-dots');
+      dots.setAttribute('aria-hidden', 'true');
+      for (var i = 0; i < items.length; i++) dots.appendChild(mk('i', i ? null : 'on'));
+      box.appendChild(count);
+      box.appendChild(dots);
+      var last = 0;
+      gal.addEventListener('scroll', function () {
+        var n = Math.round(gal.scrollLeft / gal.clientWidth);
+        if (n === last) return;
+        last = n;
+        count.textContent = (n + 1) + ' / ' + items.length;
+        [].forEach.call(dots.children, function (d, j) { d.classList.toggle('on', j === n); });
+      }, { passive: true });
     });
   }
 

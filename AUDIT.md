@@ -1,15 +1,17 @@
 RACE WEBSITE: CONTENT AND MEDIA AUDIT
-Updated: 2026-11-28
+Updated: 2026-11-29
 
-Design: alpine field-journal. Palette fixed to #dedbd6 / #849380 / #525e46 / #1c3927 / #081b17 (tints and alpha only). Fonts: Big Shoulders Display + Newsreader. No theme toggle.
+Design (third pass, 2026-11-29): rebuilt on the original jaczaar.com as the baseline. Quiet top nav (name left; .dev / Endurance / Travel; Contact pill on >=640px), Newsreader for headings at modest sizes (page title ~3.2rem), Geist for body/UI, Geist Mono only in the demo run logs, small uppercase eyebrows with a short sage rule. Dark base #081b17 with off-white text, sage accents, forest-tinted surfaces; palette fixed to #dedbd6 / #849380 / #525e46 / #1c3927 / #081b17 (tints and alpha only). tools/contrast.py checks every text/background pair on the dark base: all pass AA. Dropped: Big Shoulders display type, poster-size titles, facts ticker, giant footer wordmark.
 
-Pages (shared nav: name to Home, Work, Athletic, Travel; nav hides on scroll down. Shared footer: GitHub, X, Instagram, jaczaar.com. Shared assets/site.css and assets/site.js)
-- index.html: Home. Name, one line, arch portrait, three entry cards (Work, Athletic, Travel video teasers) on the first screen, key stats band.
-- work.html: Work. Robotics lead clip + two, resume (collapsible roles, education, skills), Kotinos featured side project with pick-and-run scorecard demo, small agent workflows pick-and-run demo, jaczaar.com.
-- endurance.html: Athletic. Photo/video band, personal bests, nine highlight race cards with photos or video, full race log by year with type filter chips.
-- travel.html: Travel. All eight destinations from assets/travel/manifest.json, with the Guatemala and Costa Rica clips in assets/ merged in. Scroll-snap reels, videos preload="none" and play in view. Instagram link.
-- calendar.html: the previous index.html training calendar, kept as is with three data fixes from race-targets.json (HYROX Toronto moved to Oct 4 with 57:32, Toronto Waterfront Marathon 3:03, withdrawn 5K Jean-Drapeau removed). Not linked from the site pages any more.
+Pages (shared nav hides on scroll down, returns on scroll up; simple footer: name, GitHub, X, Instagram, jaczaar.com; shared assets/site.css and assets/site.js)
+- index.html: hero carousel (Engineer: jacques-hero-crop.webp; Athlete: 2025-demi-marathon-jean-drapeau.jpg; Traveler: travel/scotland/02.mp4). Auto-rotates every 6 s with a crossfade, progress bar on the active dot, pauses on hover/focus, arrows, dots, swipe, arrow keys; no autoplay under reduced motion. Three entry links (.dev, Endurance, Travel) underneath. Carousel and links fit the first screen at 390x844 and 1440x900.
+- work.html (.dev): one-line intro, three robotics clips (lead clip larger), Experience timeline with More/Less (max 2 bullets per role), Education / Skills / jaczaar.com cards, Kotinos featured card with screenshots, links and the pick-and-run scorecard demo, agent workflows pick-and-run demo. Both demos auto-start on view (unchanged JS).
+- endurance.html: PB strip, "Latest race" panel (Toronto Waterfront Marathon, 3:03), eight alternating zigzag highlight rows (photo/video, swipeable 2-item galleries for Maine and Mont-Tremblant that hold maine.mp4 and tremblant.mp4), then "More races" with filter chips and thumbnails (same data and filter logic).
+- travel.html: full-bleed Scotland clip header, all eight destinations with numbered headers and clip reels, Guatemala and Costa Rica album clips merged in, Instagram link.
+- calendar.html: unchanged, not linked from the site pages.
 - wallpaper.js and year-view.html point at calendar.html.
+
+Verified 2026-11-29 (headless Chrome, 390x844 and 1440x900): no console errors, every local img/video/poster path exists, no horizontal overflow, carousel advances after 6 s and holds while hovered.
 
 Race data
 Source: /root/workspace/memory/race-targets.json (lastUpdated 2026-10-21). Only races with status "done" are listed. Skipped, dropped, withdrawn and uncertain races are left out.
@@ -34,6 +36,6 @@ Hero: jacques-race-hero-cutout.png (source) and .webp (served).
 Still missing
 - Dedicated hand pose estimation and collision-aware path planning clips (work.html names both in its one line, but no clip shows them on their own).
 - His own Instagram travel post links. travel.html uses the album originals above and links to the profile instead.
-- No photo or video for the Toronto Waterfront Marathon (2026); its highlight card is text-only.
+- No photo or video for the Toronto Waterfront Marathon (2026); it appears as the text-only "Latest race" panel and in the list.
 - The six Costa Rica album clips are flagged "uncatalogued" in the footage catalog and still need annotations there.
 - Early-season races shown on calendar.html (21K Nespresso, 5K NDL) are not in race-targets.json, so they are not in the finish log.
