@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work, Jacques Zaarour</title>
+<meta name="description" content="Resume of Jacques Zaarour: Physical AI engineer at Vention, robotics clips, AI workflow consulting and personal projects.">
+<meta name="theme-color" content="#dedbd6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2C8 2 2 8 2 16s6 14 14 14h14V16C30 8 24 2 16 2z' fill='%231c3927'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Jacques Zaarour, home"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">Jacques Zaarour</span></a>
+    <nav aria-label="Main"><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="work.html" aria-current="page">Work</a></li><li><a href="endurance.html">Endurance</a></li><li><a href="travel.html">Travel</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap work-top">
+    <div>
+      <h1 class="load" style="--i:0">Work</h1>
+      <p class="lede load" style="--i:1;margin-top:8px"><strong>Software Engineer III and tech lead for AI Applications at Vention</strong>, with several years building AI systems and cloud infrastructure. As a Physical AI engineer I work on the AI SDK: vision and perception pipelines for autonomous robot motion, collision-aware path planning, and hand pose estimation for unstructured picking.</p>
+      <p class="lede load" style="--i:2">I like cross-functional teams, and turning technical architecture into plans stakeholders can act on. McGill mechanical engineering, minor in software.</p>
+      <ul class="focus load" style="--i:3">
+        <li><b>Perception</b><span>NVIDIA FoundationPose and SAM3 to find and pose parts in a cluttered bin</span></li>
+        <li><b>Motion</b><span>Collision-aware path planning for autonomous robot cells</span></li>
+        <li><b>Hands</b><span>Hand pose estimation for unstructured picking</span></li>
+        <li><b>Side business</b><span><a href="#side">AI consulting and workflow building</a></span></li>
+      </ul>
+    </div>
+    <div class="reel" aria-label="Robotics clips">
+      <figure class="load" style="--i:2"><div class="media"><video src="assets/robotics-unstructured-picking.mp4" poster="assets/robotics-unstructured-picking-poster.jpg" muted playsinline loop preload="none" data-autoplay aria-label="Unstructured picking demo"></video></div><figcaption class="below">Unstructured picking with NVIDIA and Meta foundation models</figcaption></figure>
+      <figure class="load" style="--i:3"><div class="media"><video src="assets/robotics-cell-motion.mp4" poster="assets/robotics-cell-motion-poster.jpg" muted playsinline loop preload="none" data-autoplay aria-label="Robot cell motion"></video></div><figcaption class="below">Collision-aware motion inside the cell</figcaption></figure>
+      <figure class="load" style="--i:4"><div class="media"><video src="assets/robotics-most-days.mp4" poster="assets/robotics-most-days-poster.jpg" muted playsinline loop preload="none" data-autoplay aria-label="A normal day at the robot cell"></video></div><figcaption class="below">Most days: testing on a live cell</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px">
+    <div class="wrap">
+      <div class="sec-head rv"><h2>Experience</h2><p>Four roles, newest first. Vention since 2024.</p></div>
+      <ol class="timeline">
+<li class="t-item now rv">
+          <div class="t-when">Sep 2026 to now</div>
+          <div class="t-body">
+            <h3>Software Engineer III, Physical AI <span>at Vention</span></h3>
+            <p class="muted">Tech lead for AI Applications, leading software for Vention&#x27;s Physical AI and unstructured bin picking. I work on the AI SDK: vision and perception pipelines for autonomous robot motion, collision-aware path planning, and hand pose estimation for unstructured picking.</p>
+            <ul class="bul"><li>Lead developer of GRIIP, Vention&#x27;s public bin-picking SDK</li><li>Build the perception and motion planning behind autonomous robot cells</li><li>Built the AI Operator App from zero, now running cells at customer sites</li><li>Run self-improving agent loops on live robot cells</li><li>Trained an online grasp-ranking model on production data</li><li>Take Physical AI systems from prototype to production with customers and partners</li></ul>
+            <ul class="tags"><li>Python</li><li>gRPC</li><li>FoundationPose</li><li>SAM3</li><li>React</li><li>MQTT</li><li>Docker</li></ul>
+          </div>
+        </li>
+<li class="t-item rv">
+          <div class="t-when">2024 to Aug 2026</div>
+          <div class="t-body">
+            <h3>Software Engineer II <span>at Vention</span></h3>
+            <p class="muted">Built full-stack applications on the AI Apps team that wrap complex AI and perception pipelines. Contributed to the APIs and developer environments that let AI engineers integrate cleanly, and improved CI/CD with parallelized workflows, mock publishing and distributed Nx agents.</p>
+            <ul class="bul"><li>Built the full-stack application wrapping an AI vision pipeline (NVIDIA FoundationPose + SAM3) for autonomous bin picking, including 3D scene calibration</li><li>Shipped a real-time analytics dashboard end to end: NestJS ingestion into TimescaleDB, surfaced in React over WebSockets</li><li>Drove the Nx monorepo migration across 15+ applications and 12+ shared libraries with fully automated CI/CD pipelines</li><li>Core contributor to the Python Machine Logic SDK, the main interface developers use to program robotic motion paths</li><li>Co-built a shared React component library with TDD practices and contributed to the Jest to Vitest migration across the org</li><li>Optimized CI/CD with parallelized test suites, mock publishing, distributed Nx agents and GitHub Actions workflows</li><li>Designed and shipped REST and gRPC APIs consumed by internal teams and external integrators</li></ul>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>NestJS</li><li>Python</li><li>Nx</li><li>TimescaleDB</li><li>Docker</li><li>GitHub Actions</li></ul>
+          </div>
+        </li>
+<li class="t-item rv">
+          <div class="t-when">Aug 2024 to Dec 2024</div>
+          <div class="t-body">
+            <h3>SDET / QA Engineer <span>at Vention</span></h3>
+            <p class="muted">Set up E2E testing infrastructure from the ground up before moving to development. Built automated quality gates, wrote the system architecture documentation, and worked across teams to define quality standards.</p>
+            <ul class="bul"><li>Built the first E2E testing framework with Playwright and Cypress, enabling confident release cycles</li><li>Wrote the architecture and data flow diagrams that remain the team&#x27;s main system reference</li><li>Integrated automated test suites into CI with GitHub Actions, catching regressions before merge</li><li>Worked with product, design and firmware stakeholders to define cross-team quality metrics</li><li>Created reusable page-object models and test utilities adopted by several product teams</li><li>Cut the flaky test rate by 80% with deterministic waits, network mocking and isolated test environments</li></ul>
+            <ul class="tags"><li>Playwright</li><li>Cypress</li><li>GitHub Actions</li><li>Jira</li></ul>
+          </div>
+        </li>
+<li class="t-item rv">
+          <div class="t-when">May 2023 to Aug 2023</div>
+          <div class="t-body">
+            <h3>Software Consultant Intern <span>at KPMG</span></h3>
+            <p class="muted">Developed generative AI proofs of concept and enterprise automation workflows. Built a GPT-powered Excel add-in in C#/.NET and designed RPA pipelines with UiPath and Power Automate for client teams.</p>
+            <ul class="bul"><li>Built a GPT-powered Excel add-in in C#/.NET using the OpenAI API, demoed to enterprise clients</li><li>Designed automation workflows with UiPath and Power Automate, removing hours of manual processing</li><li>Pitched AI adoption roadmaps directly to client leadership, shaping their generative AI strategy</li><li>Developed internal tooling that streamlined consultant onboarding and cut setup time by 40%</li><li>Worked with senior consultants to scope technical requirements for Fortune 500 engagements</li></ul>
+            <ul class="tags"><li>C#</li><li>.NET</li><li>OpenAI API</li><li>UiPath</li><li>Power Automate</li></ul>
+          </div>
+        </li>
+      </ol>
+      <p class="t-earlier rv">Earlier: strategy consulting at KPMG, mechanical designer at CAE.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv"><h2>Education</h2></div>
+      <div class="edu">
+        <article class="card rv">
+          <p class="meta">McGill University, Montreal</p>
+          <h3>BS Mechanical Engineering, minor in Software Engineering</h3>
+          <p>3.8 GPA, Dean's List throughout, top 5% of the faculty, graduated with distinction.</p>
+        </article>
+        <article class="card rv" style="--i:1">
+          <p class="meta">McGill Rocket Team, Sep 2021 to Jul 2022</p>
+          <h3>Propulsion Engineer and Team Lead</h3>
+          <ul class="bul">
+            <li>Led an 8-person propulsion team and a $60k+ budget to a competition-ready hybrid engine and launch rail, awarded Best Design at Spaceport America Cup 2022</li>
+            <li>Moved the team from an off-the-shelf solid motor to a student-built hybrid propulsion system</li>
+            <li>Owned launch rail design, fabrication and testing for safe deployment at competition</li>
+          </ul>
+        </article>
+        <article class="card rv" style="--i:2">
+          <p class="meta">Capstone project</p>
+          <h3>In-seat safety compartment for Air Canada</h3>
+          <ul class="bul">
+            <li>Designed an in-seat compartment for secure storage of oversized and delicate luggage in flight</li>
+            <li>Tested and validated against FAA and Transport Canada cabin safety standards</li>
+            <li>Met emergency egress and structural load requirements</li>
+          </ul>
+        </article>
+      </div>
+      <div class="sec-head rv" style="margin-top:30px"><h2>Expertise</h2></div>
+      <div class="three">
+        <article class="card rv"><h3>Software engineering</h3><p>System architecture, API design and full-stack development across web and robotics.</p><ul class="tags"><li>Python</li><li>TypeScript</li><li>React</li><li>NestJS</li><li>gRPC / Protobuf</li><li>FastAPI</li></ul></article>
+        <article class="card rv" style="--i:1"><h3>AI and robotics</h3><p>Perception pipelines, robot control, AI-driven development workflows and agentic systems.</p><ul class="tags"><li>Computer vision</li><li>NVIDIA FoundationPose</li><li>IK / motion planning</li><li>Claude / Anthropic</li><li>RAG</li><li>Vercel AI SDK</li></ul></article>
+        <article class="card rv" style="--i:2"><h3>Infrastructure and data</h3><p>Cloud-native architecture, containers, CI/CD pipelines and monorepo tooling.</p><ul class="tags"><li>AWS</li><li>GCP</li><li>Docker</li><li>GitHub Actions</li><li>Nx</li><li>TimescaleDB</li></ul></article>
+      </div>
+      <div class="sec-head rv" style="margin-top:30px"><h2>Certificates</h2></div>
+      <div class="three">
+        <article class="card rv"><h3>Model Context Protocol</h3><p>Anthropic. AI system integration and tool-use patterns.</p></article>
+        <article class="card rv" style="--i:1"><h3>Artificial Intelligence with Python</h3><p>HarvardX. ML, neural networks, NLP and computer vision.</p></article>
+        <article class="card rv" style="--i:2"><h3>Learning C# for Azure DevOps</h3><p>LinkedIn. Cloud development and DevOps automation.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark biz" id="side">
+    <div class="wrap">
+      <div class="biz-head">
+        <div class="rv">
+          <h2>Side business: AI consulting and workflow building</h2>
+          <p>Outside Vention I help teams automate the repetitive parts of their work with Claude, through <a href="https://jaczaar.com" target="_blank" rel="noopener">jaczaar.com</a> and as part of Anthropic's partner network. Each workflow mixes three kinds of step: code where the job is predictable, an agent where it needs judgement, and a person where it needs a decision.</p>
+        </div>
+        <ul class="biz-offer rv" style="--i:1">
+          <li><b>Map</b>Find the steps worth automating and the ones a person should keep.</li>
+          <li><b>Build</b>Code, agents and review points wired into the tools you already use.</li>
+          <li><b>Hand over</b>Runs on a schedule, with logs you can read and a way to correct it.</li>
+        </ul>
+      </div>
+
+      <article class="example rv">
+        <div class="example-shots">
+          <img class="desk" src="assets/kotinos-desktop.jpg" alt="Kotinos scorecard flow on desktop: five pillars, each fetching its own data, then review and PDF" width="1200" height="750" loading="lazy">
+          <img class="mob" src="assets/kotinos-mobile.jpg" alt="Kotinos scorecard flow on a phone" width="555" height="1200" loading="lazy">
+        </div>
+        <div>
+          <h3>Example: Kotinos athlete scorecard</h3>
+          <dl class="qa">
+            <div><dt>What it is</dt><dd>A workflow that turns an athlete's name and a client brief into a scored report, with a PDF at the end.</dd></div>
+            <div><dt>Who it's for</dt><dd>Brands and agencies deciding which athletes to sponsor or partner with, who today do this research by hand.</dd></div>
+            <div><dt>What it does</dt><dd>Scores five pillars from 1 to 5: performance against league peers, social reach, momentum in public interest, reputation from two years of news, and fit with the brief. Code fetches and ranks the data, agents read the articles and write the summary, and a person reviews before the client gets anything.</dd></div>
+          </dl>
+          <div class="btn-row"><a class="btn" href="https://kotinos-share.vercel.app" target="_blank" rel="noopener">Open the live demo</a><a class="btn ghost" href="https://jaczaar.com" target="_blank" rel="noopener">jaczaar.com</a></div>
+        </div>
+      </article>
+
+      <div class="demo rv" data-demo>
+        <div class="demo-pick">
+          <h3>Pick a workflow</h3>
+          <p>Each one runs here with sample data.</p>
+          <button class="wf" type="button" data-flow="scorecard" aria-pressed="true"><b>Athlete scorecard</b><span>The Kotinos flow</span></button>
+          <button class="wf" type="button" data-flow="inbox" aria-pressed="false"><b>Morning inbox triage</b><span>Drafts, never sends alone</span></button>
+          <button class="wf" type="button" data-flow="race" aria-pressed="false"><b>Race-week plan</b><span>Calendar-aware taper</span></button>
+          <button class="wf" type="button" data-flow="leads" aria-pressed="false"><b>Company research brief</b><span>Before a sales call</span></button>
+        </div>
+        <div class="demo-run">
+          <div class="demo-bar">
+            <h3 data-flow-title>Athlete scorecard</h3>
+            <ul class="legend" aria-label="Step types"><li><i class="k-human"></i>Human</li><li><i class="k-code"></i>Code</li><li><i class="k-agent"></i>Agent</li></ul>
+            <button class="btn run-btn" type="button" data-run>Run workflow</button>
+          </div>
+          <ol class="steps" data-steps aria-live="polite"></ol>
+          <div class="output" data-output aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head rv"><h2>Other things I've built</h2><p>Used by me, colleagues and training partners.</p></div>
+      <ul class="projects"><li class="rv" style="--i:0"><a class="proj" href="https://algopulse-app.web.app" target="_blank" rel="noopener">
+          <h3>AlgoPulse <small>algopulse-app.web.app</small></h3><p>A thin-client macOS app backed by a production FastAPI service for regular coding interview practice, with secure code execution and no exposed API keys.</p><ul class="tags"><li>Python</li><li>FastAPI</li><li>Firestore</li><li>Cloud Run</li><li>TypeScript</li><li>Next.js</li><li>Judge0</li></ul></a></li><li class="rv" style="--i:1"><a class="proj" href="https://trainsync.ca" target="_blank" rel="noopener">
+          <h3>TrainSync <small>trainsync.ca</small></h3><p>Conversational AI agent for personalized coaching and automatic scheduling. Turns natural language into structured workouts and syncs them to your watch.</p><ul class="tags"><li>TypeScript</li><li>Vercel AI SDK</li><li>WhatsApp</li><li>Twilio</li><li>intervals.icu</li><li>Redis</li><li>RAG</li><li>Garmin</li></ul></a></li><li class="rv" style="--i:2"><a class="proj" href="https://mira.jaczaar.com" target="_blank" rel="noopener">
+          <h3>Mira <small>mira.jaczaar.com</small></h3><p>Auto-scheduling desktop app in the style of Motion. Syncs Jira tasks and GitHub PRs with Google Calendar so you can focus on the work, not the planning.</p><ul class="tags"><li>Svelte</li><li>TypeScript</li><li>Rust</li><li>Tauri</li><li>Google Calendar</li><li>Jira</li><li>GitHub</li></ul></a></li><li class="rv" style="--i:3"><a class="proj" href="https://cclessons.jaczaar.com/" target="_blank" rel="noopener">
+          <h3>Claude Code Best Practices <small>cclessons.jaczaar.com</small></h3><p>Interactive learning site with AI-generated flashcard lessons published three times a week, teaching developers how to get the most out of Claude Code.</p><ul class="tags"><li>TypeScript</li><li>Vite</li><li>GitHub Actions</li><li>Claude Code</li><li>GitHub Pages</li></ul></a></li></ul>
+    </div>
+  </section>
+</main>
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Say hello</h2>
+      <p class="muted">Robotics, AI workflows, a race to recommend or a place to fly a drone. The fastest way to reach me is a message on LinkedIn or X.</p>
+    </div>
+    <div>
+      <h3>Elsewhere</h3>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/jaczaar/" rel="noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="https://github.com/jaczaar" rel="noopener" target="_blank">GitHub</a></li>
+        <li><a href="https://x.com/jaczaar" rel="noopener" target="_blank">X</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Pages</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="endurance.html">Endurance</a></li>
+        <li><a href="travel.html">Travel</a></li>
+      </ul>
+    </div>
+    <p class="fine">&copy; 2026 Jacques Zaarour, Montreal.</p>
+  </div>
+</footer>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
